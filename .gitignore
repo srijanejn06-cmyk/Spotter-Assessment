@@ -40,3 +40,7 @@ dist/
 .env.*
 *.pem
 *.key
+
+# Duplicate or source-bundle-only files not part of submission
+/december-chart-inputs.csv
+/SOURCE_BUNDLE_README.md
