@@ -1,0 +1,3 @@
+dataset,rows,duplicate_rows,duplicate_load_ids,missing_cells,missing_weight,negative_weight,missing_market_index,date_start,date_end,distance_iqr_outliers,weight_iqr_outliers,quote_signal_iqr_outliers
+training,48000,0,0,674,300,292,374,2025-01-01,2025-10-31,32,424,1956
+validation,12000,0,0,414,165,145,249,2025-11-01,2025-12-31,0,172,76
